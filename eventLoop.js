@@ -23,4 +23,4 @@ Promise.resolve().then(() => {
 setTimeout(() => console.log("Timeout 2"), 0);
 
 console.log("End");
-
+console.log("test")
